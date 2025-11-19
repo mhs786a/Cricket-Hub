@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "title": "India Clinches Series Win",
+    "description": "India secures a 3-1 series victory over Australia with dominant batting performances from Virat Kohli and Rohit Sharma.",
+    "date": "2025-11-15",
+    "category": "International"
+  },
+  {
+    "id": 2,
+    "title": "England Announces T20 Squad",
+    "description": "England reveals its 15-man squad for the upcoming T20 World Cup with several surprise inclusions and veteran players.",
+    "date": "2025-11-14",
+    "category": "Team News"
+  },
+  {
+    "id": 3,
+    "title": "New Records in IPL",
+    "description": "This IPL season sees record-breaking sixes and highest run chases, making it the most exciting tournament in history.",
+    "date": "2025-11-13",
+    "category": "IPL"
+  }
+]

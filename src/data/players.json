@@ -1,0 +1,134 @@
+{
+  "Team India": [
+    {
+      "id": 1,
+      "name": "Rohit Sharma",
+      "role": "Captain/Batsman",
+      "matches": 243
+    },
+    {
+      "id": 2,
+      "name": "Virat Kohli",
+      "role": "Batsman",
+      "matches": 274
+    },
+    {
+      "id": 3,
+      "name": "Jasprit Bumrah",
+      "role": "Bowler",
+      "matches": 132
+    },
+    {
+      "id": 4,
+      "name": "Hardik Pandya",
+      "role": "All-Rounder",
+      "matches": 89
+    },
+    {
+      "id": 5,
+      "name": "KL Rahul",
+      "role": "Wicketkeeper",
+      "matches": 112
+    },
+    {
+      "id": 6,
+      "name": "Ravindra Jadeja",
+      "role": "All-Rounder",
+      "matches": 198
+    },
+    {
+      "id": 7,
+      "name": "Mohammed Shami",
+      "role": "Bowler",
+      "matches": 105
+    },
+    {
+      "id": 8,
+      "name": "Shubman Gill",
+      "role": "Batsman",
+      "matches": 45
+    }
+  ],
+  "Team Australia": [
+    {
+      "id": 9,
+      "name": "Pat Cummins",
+      "role": "Captain/Bowler",
+      "matches": 145
+    },
+    {
+      "id": 10,
+      "name": "Steve Smith",
+      "role": "Batsman",
+      "matches": 198
+    },
+    {
+      "id": 11,
+      "name": "Glenn Maxwell",
+      "role": "All-Rounder",
+      "matches": 167
+    },
+    {
+      "id": 12,
+      "name": "Mitchell Starc",
+      "role": "Bowler",
+      "matches": 187
+    },
+    {
+      "id": 13,
+      "name": "David Warner",
+      "role": "Batsman",
+      "matches": 234
+    },
+    {
+      "id": 14,
+      "name": "Travis Head",
+      "role": "Batsman",
+      "matches": 98
+    },
+    {
+      "id": 15,
+      "name": "Josh Hazlewood",
+      "role": "Bowler",
+      "matches": 134
+    },
+    {
+      "id": 16,
+      "name": "Marnus Labuschagne",
+      "role": "Batsman",
+      "matches": 67
+    }
+  ],
+  "Team England": [
+    {
+      "id": 17,
+      "name": "Jos Buttler",
+      "role": "Captain/Wicketkeeper",
+      "matches": 189
+    },
+    {
+      "id": 18,
+      "name": "Ben Stokes",
+      "role": "All-Rounder",
+      "matches": 176
+    },
+    {
+      "id": 19,
+      "name": "Joe Root",
+      "role": "Batsman",
+      "matches": 223
+    },
+    {
+      "id": 20,
+      "name": "Jofra Archer",
+      "role": "Bowler",
+      "matches": 78
+    },
+    {
+      "id": 21,
+      "name": "Jonny Bairstow",
+      "role": "Batsman",
+      "matches": 167
+    }
+  ]
+}

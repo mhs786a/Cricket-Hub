@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "name": "India",
+    "captain": "Rohit Sharma",
+    "flag": "🇮🇳",
+    "ranking": 1
+  },
+  {
+    "id": 2,
+    "name": "Australia",
+    "captain": "Pat Cummins",
+    "flag": "🇦🇺",
+    "ranking": 2
+  },
+  {
+    "id": 3,
+    "name": "England",
+    "captain": "Jos Buttler",
+    "flag": "🏴󐁧󐁢󐁥󐁮󐁧󐁿",
+    "ranking": 3
+  },
+  {
+    "id": 4,
+    "name": "Pakistan",
+    "captain": "Babar Azam",
+    "flag": "🇵🇰",
+    "ranking": 4
+  },
+  {
+    "id": 5,
+    "name": "South Africa",
+    "captain": "Temba Bavuma",
+    "flag": "🇿🇦",
+    "ranking": 5
+  },
+  {
+    "id": 6,
+    "name": "New Zealand",
+    "captain": "Kane Williamson",
+    "flag": "🇳🇿",
+    "ranking": 6
+  }
+]

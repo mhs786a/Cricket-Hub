@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "title": "World Cup Final",
+    "description": "India celebrates winning the 2025 World Cup in a thrilling final against Australia.",
+    "tags": ["World Cup", "Final", "India"]
+  },
+  {
+    "id": 2,
+    "title": "Record Sixes",
+    "description": "This IPL season saw the most sixes in tournament history with over 1500 maximums.",
+    "tags": ["IPL", "Records", "Sixes"]
+  },
+  {
+    "id": 3,
+    "title": "Unstoppable Fans",
+    "description": "A packed stadium showcasing the love of cricket around the world.",
+    "tags": ["Fans", "Stadium", "Atmosphere"]
+  },
+  {
+    "id": 4,
+    "title": "Rain Interrupts Play",
+    "description": "Match halted due to heavy rain but fans kept the spirit alive with chants and dances.",
+    "tags": ["Weather", "Delay", "Fans"]
+  },
+  {
+    "id": 5,
+    "title": "Team Victory",
+    "description": "Australia seals the series win with dominant performance in the final match.",
+    "tags": ["Australia", "Victory", "Series"]
+  },
+  {
+    "id": 6,
+    "title": "Century Celebration",
+    "description": "Virat Kohli celebrates his 50th ODI century in style with a classic cover drive.",
+    "tags": ["Century", "Kohli", "Milestone"]
+  }
+]

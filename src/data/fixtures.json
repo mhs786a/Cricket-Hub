@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "match": "India vs Australia",
+    "date": "5 Oct 2025",
+    "venue": "Wankhede Stadium, Mumbai",
+    "status": "upcoming"
+  },
+  {
+    "id": 2,
+    "match": "England vs Pakistan",
+    "date": "7 Oct 2025",
+    "venue": "Lord's, London",
+    "status": "upcoming"
+  },
+  {
+    "id": 3,
+    "match": "South Africa vs New Zealand",
+    "date": "9 Oct 2025",
+    "venue": "Newlands, Cape Town",
+    "status": "upcoming"
+  },
+  {
+    "id": 4,
+    "match": "India vs England",
+    "date": "12 Oct 2025",
+    "venue": "Eden Gardens, Kolkata",
+    "status": "upcoming"
+  },
+  {
+    "id": 5,
+    "match": "Australia vs Pakistan",
+    "date": "15 Oct 2025",
+    "venue": "MCG, Melbourne",
+    "status": "upcoming"
+  },
+  {
+    "id": 6,
+    "match": "New Zealand vs South Africa",
+    "date": "18 Oct 2025",
+    "venue": "Basin Reserve, Wellington",
+    "status": "upcoming"
+  }
+]
